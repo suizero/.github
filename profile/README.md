@@ -17,7 +17,7 @@
 ### 🔍 SuiZero Explorer — [suizero.xyz](https://suizero.xyz)
 A Sui blockchain explorer for inspecting transactions, objects, addresses, and network activity.
 
-### 🔨 [SuiForge](./SuiForge)
+### 🔨 [SuiForge](https://github.com/suizero/SuiForge)
 The Sui mainnet testing framework. **Fork. Execute. Simulate. Verify.**
 Execute transactions against a locally forked Sui mainnet (and testnet) state, with provenance-stamped reports that show exactly what was proven — and what was manufactured in setup.
 
@@ -25,7 +25,7 @@ Execute transactions against a locally forked Sui mainnet (and testnet) state, w
 npm install -D suiforge
 ```
 
-### 🛡️ [Scanner](./scanner)
+### 🛡️ [Scanner](https://github.com/suizero/scanner)
 Advanced Sui smart contract scanner, written in Rust.
 
 ---
