@@ -27,7 +27,7 @@
 
 ---
 
-SUIZERO builds tools for exploring, testing, and reviewing software on the Sui blockchain. Founded by smart contract auditor and bug bounty hunter [Bibek Kandel](https://github.com/kaveyjoe), SUIZERO is guided by a simple standard: **a claim is only as good as its proof.** Exact evidence, reproducible results, and clear disclosure of what a tool establishes — and what it does not.
+SUIZERO builds tools for exploring, testing, and reviewing software on the Sui blockchain, guided by a simple standard: **a claim is only as good as its proof.** Exact evidence, reproducible results, and clear disclosure of what a tool establishes — and what it does not.
 
 ## Flagship products
 
@@ -90,7 +90,7 @@ SuiForge and Scanner are open source and developed in the open. Issues, question
 
 ## About
 
-SUIZERO is founded by **Bibek Kandel** ([@kaveyjoe](https://github.com/kaveyjoe)), a smart contract auditor, bug bounty hunter, and security researcher. Follow along on [X](https://x.com/kaveyjoe).
+SUIZERO builds explorer, security, and fork-testing tools for the Sui blockchain. Follow along on [X](https://x.com/kaveyjoe).
 
 ---
 
