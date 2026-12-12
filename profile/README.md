@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://suizero.xyz"><img src="https://img.shields.io/badge/website-suizero.xyz-2563EB?style=flat-square&amp;labelColor=0B1220" alt="Website: suizero.xyz" /></a>
-  <a href="https://www.npmjs.com/package/suiforge"><img src="https://img.shields.io/npm/v/suiforge?style=flat-square&amp;labelColor=0B1220&amp;color=2563EB&amp;label=npm%20suiforge" alt="npm: suiforge version" /></a>
+  <a href="https://www.npmjs.com/package/suiforge"><img src="https://img.shields.io/npm/v/suiforge?style=flat-square&amp;labelColor=0B1220&amp;color=2563EB&amp;label=npm%20suiforge" alt="npm: suiforge" /></a>
   <a href="https://github.com/suizero/SuiForge/releases"><img src="https://img.shields.io/github/v/release/suizero/SuiForge?style=flat-square&amp;labelColor=0B1220&amp;color=2563EB&amp;label=SuiForge" alt="SuiForge latest release" /></a>
   <a href="https://github.com/suizero/SuiForge/blob/main/LICENSE"><img src="https://img.shields.io/github/license/suizero/SuiForge?style=flat-square&amp;labelColor=0B1220&amp;color=2563EB" alt="SuiForge license" /></a>
 </p>
@@ -29,37 +29,46 @@
 
 SUIZERO builds tools for exploring, testing, and reviewing software on the Sui blockchain. Founded by smart contract auditor and bug bounty hunter [Bibek Kandel](https://github.com/kaveyjoe), SUIZERO is guided by a simple standard: **a claim is only as good as its proof.** Exact evidence, reproducible results, and clear disclosure of what a tool establishes — and what it does not.
 
-## What we build
+## Flagship products
 
-| Product | What it does | Get it |
-| --- | --- | --- |
-| **[SuiZero Explorer](https://suizero.xyz)** | Sui blockchain explorer — every transaction explained in plain language | [suizero.xyz](https://suizero.xyz) |
-| **[SuiForge](https://github.com/suizero/SuiForge)** | Mainnet & testnet fork testing framework. Fork. Execute. Simulate. Verify. | `npm install -D suiforge` |
-| **[Scanner](https://github.com/suizero/scanner)** | Static analysis for Sui Move smart contracts, written in Rust | [GitHub](https://github.com/suizero/scanner) |
-
-## SuiZero Explorer
-
-Raw chain data should read like a story, not a hex dump. [suizero.xyz](https://suizero.xyz) decodes programmable transaction blocks command-by-command — transfers, Move calls with named arguments, object and balance changes, gas broken down honestly — and explains what actually happened.
-
-- **Explore** — transactions, packages with verified source, objects, NFTs, the complete validator set, and live network analytics
-- **Analyze** — DeFi dashboard across the Sui ecosystem, and a Move security auditor with 48 rules for source or any deployed package
-- **Learn** — SuiZero Academy with 100+ guides and hands-on mainnet labs, plus a directory of 60+ verified Web3 bug-bounty programs
-
-**[Explore Sui at suizero.xyz →](https://suizero.xyz)**
-
-## SuiForge
-
-**The Sui mainnet & testnet fork testing framework. Fork. Execute. Simulate. Verify.**
-
-A security finding counts when it is demonstrated, not asserted. SuiForge executes transactions against a locally forked Sui mainnet (or testnet) state at a pinned checkpoint — real deployed pools, vaults, caps, and balances, with real Move execution and persistent multi-transaction writes. Impersonation, funding cheatcodes, Clock warp, and Move publish-on-fork included; every run carries a provenance stamp that distinguishes real forked state from manufactured setup.
+<table>
+<tr>
+<td width="50%" valign="top">
+<div align="center">
+<img src="./assets/logo.png" alt="SuiZero Explorer logo" width="120" />
+<h3>SuiZero Explorer</h3>
+<p><strong>Every Sui transaction, explained in plain language.</strong></p>
+</div>
+<p>Raw chain data should read like a story, not a hex dump. The Explorer decodes programmable transaction blocks command-by-command — transfers, Move calls with named arguments, object and balance changes, gas broken down honestly — and explains what actually happened.</p>
+<ul>
+<li><strong>Decoded PTBs</strong> — every command, object change, and balance delta in plain language</li>
+<li><strong>Explore</strong> — transactions, packages with verified source, objects, NFTs, the complete validator set, and live network analytics</li>
+<li><strong>Analyze</strong> — DeFi dashboard across the Sui ecosystem, and a Move security auditor with 48 rules for source or any deployed package</li>
+<li><strong>Learn</strong> — SuiZero Academy with 100+ guides and hands-on mainnet labs, plus a directory of 60+ verified Web3 bug-bounty programs</li>
+</ul>
+<p align="center"><strong><a href="https://suizero.xyz">Open suizero.xyz →</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<div align="center">
+<img src="./assets/suiforge-mark.png" alt="SuiForge logo" width="120" />
+<h3>SuiForge</h3>
+<p><strong>Fork. Execute. Simulate. Verify.</strong></p>
+</div>
+<p>The Sui mainnet &amp; testnet fork testing framework. A security finding counts when it is demonstrated, not asserted — SuiForge executes transactions against a locally forked Sui mainnet (or testnet) state at a pinned checkpoint, with real deployed pools, vaults, caps, and balances.</p>
+<ul>
+<li><strong>Pinned fork</strong> — mainnet or testnet state at an exact checkpoint, never &ldquo;latest&rdquo;</li>
+<li><strong>Real execution</strong> — Mysten Move VM, persistent multi-transaction writes</li>
+<li><strong>Cheatcodes</strong> — impersonation, funding, Clock warp, snapshot/revert, Move publish-on-fork</li>
+<li><strong>Honest proof</strong> — taint journal plus GREEN / YELLOW / RED provenance stamp and a report draft stating what the run proves, and what it does not</li>
+</ul>
+<p align="center"><code>npm install -D suiforge</code></p>
+<p align="center"><strong><a href="https://github.com/suizero/SuiForge">GitHub</a></strong> · <strong><a href="https://www.npmjs.com/package/suiforge">npm</a></strong> · Node.js 20+ · MIT</p>
+</td>
+</tr>
+</table>
 
 > Exact state, exact execution — not exact network, time, randomness, or economics.
-
-```bash
-npm install -D suiforge
-```
-
-Node.js 20+ · MIT licensed · [Documentation](https://github.com/suizero/SuiForge#readme) · [npm](https://www.npmjs.com/package/suiforge)
+> That fidelity contract is printed in SuiForge's CLI banner and in every exported report.
 
 ## Scanner
 
