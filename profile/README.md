@@ -62,7 +62,7 @@ SUIZERO builds tools for exploring, testing, and reviewing software on the Sui b
 <li><strong>Honest proof</strong> — taint journal plus GREEN / YELLOW / RED provenance stamp and a report draft stating what the run proves, and what it does not</li>
 </ul>
 <p align="center"><code>npm install -D suiforge</code></p>
-<p align="center"><strong><a href="https://github.com/suizero/SuiForge">GitHub</a></strong> · <strong><a href="https://www.npmjs.com/package/suiforge">npm</a></strong> · Node.js 20+ · MIT</p>
+<p align="center"><strong><a href="https://forge.suizero.xyz">forge.suizero.xyz</a></strong> · <strong><a href="https://github.com/suizero/SuiForge">GitHub</a></strong> · <strong><a href="https://www.npmjs.com/package/suiforge">npm</a></strong> · Node.js 20+ · MIT</p>
 </td>
 </tr>
 </table>
