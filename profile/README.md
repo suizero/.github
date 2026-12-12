@@ -20,7 +20,7 @@
   <a href="https://github.com/suizero/SuiForge">SuiForge</a> ·
   <a href="https://github.com/suizero/scanner">Scanner</a> ·
   <a href="https://www.npmjs.com/package/suiforge">npm</a> ·
-  <a href="https://x.com/kaveyjoe">X</a>
+  <a href="https://x.com/suizeroexplorer">X</a>
 </p>
 
 </div>
@@ -90,7 +90,7 @@ SuiForge and Scanner are open source and developed in the open. Issues, question
 
 ## About
 
-SUIZERO builds explorer, security, and fork-testing tools for the Sui blockchain. Follow along on [X](https://x.com/kaveyjoe).
+SUIZERO builds explorer, security, and fork-testing tools for the Sui blockchain. Follow along on [X](https://x.com/suizeroexplorer).
 
 ---
 
@@ -100,7 +100,7 @@ Built on <a href="https://sui.io">Sui</a> ·
 <a href="https://suizero.xyz">suizero.xyz</a> ·
 <a href="https://github.com/suizero/SuiForge">SuiForge</a> ·
 <a href="https://github.com/suizero/scanner">Scanner</a> ·
-<a href="https://x.com/kaveyjoe">@kaveyjoe</a><br/>
+<a href="https://x.com/suizeroexplorer">@suizeroexplorer</a><br/>
 © 2026 SUIZERO
 </sub>
 </div>
